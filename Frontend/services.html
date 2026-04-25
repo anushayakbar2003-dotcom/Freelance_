@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services Listing</title>
+    <link rel="stylesheet" href="app.css">
+</head>
+<body>
+
+<header>
+    <div>
+        <h3>The FreelanceHub</h3>
+    </div>
+
+    <div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="services.html">Services Listing</a>
+            <a href="dashboard.html">User Dashboard</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- SEARCH -->
+    <label>Search Service:</label>
+    <input type="text" id="searchInput" placeholder="Enter service name">
+    <button onclick="searchService()">Search</button>
+
+    <br><br>
+
+    <!-- FILTER -->
+    <label>Filter By:</label>
+    <select id="filterType" onchange="showFilterOptions()">
+        <option value="">Select Filter</option>
+        <option value="category">Category</option>
+        <option value="price">Price</option>
+        <option value="rating">Rating</option>
+    </select>
+
+    <!-- FILTER OPTIONS -->
+    <select id="filterOptions">
+        <option value="">Select Option</option>
+    </select>
+
+    <button onclick="filterService()">Apply Filter</button>
+
+    <br><br>
+
+    <!-- SORT -->
+    <label>Sort By:</label>
+    <select id="sortOption">
+        <option value="">Select Sort</option>
+        <option value="price">Price</option>
+        <option value="rating">Rating</option>
+    </select>
+
+    <button onclick="sortService()">Sort</button>
+
+    <br><br>
+
+    <!-- SERVICES DISPLAY -->
+    <section id="servicesContainer">
+        
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy;FreelanceHub</p>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
